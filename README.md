@@ -1,11 +1,6 @@
 <h1 align="center">Arthur Rodrigues</h1>
 
-<h3 align="center">Desenvolvedor Back-end Java</h3>
-
-<p align="center">
-  Java • Spring Boot • APIs REST • PostgreSQL<br>
-  Buscando oportunidade de Estágio ou Desenvolvedor Back-end Júnior
-</p>
+<h3 align="center">Desenvolvedor Full-Stack</h3>
 
 <p align="center">
   <a href="https://github.com/ArthurRodrigues4433">
@@ -18,24 +13,17 @@
 
 ## Perfil
 
-Estudante de **Análise e Desenvolvimento de Sistemas**, com foco atual em **desenvolvimento Back-end com Java**.
+Estudante de **Análise e Desenvolvimento de Sistemas** e estagiário na área de desenvolvimento, trabalhando com **Vue.js** na construção e manutenção de interfaces web.
 
-Tenho experiência prática de estudos com **Python, FastAPI, Django, APIs REST e bancos de dados relacionais** e atualmente estou aprofundando meus conhecimentos em **Java, Programação Orientada a Objetos e Spring Boot**.
+Estou ampliando meus conhecimentos em desenvolvimento Full Stack, explorando também o desenvolvimento Back-end com **Java, Spring Boot e APIs REST**, além de experiência prévia com Python e bancos de dados relacionais.
 
-Meu foco é desenvolver projetos práticos e construir uma base sólida para atuar profissionalmente como desenvolvedor Back-end.
+Busco evoluir através de projetos práticos e da experiência no desenvolvimento de aplicações reais.
 
 ---
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,python,fastapi,react,javascript,html,css,git,github" />
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,python,fastapi,vuejs,react,javascript,html,css" />
 </div>
-
-<p align="center">
-  <strong>Principal:</strong> Java • Spring Boot • PostgreSQL • APIs REST • Git / GitHub
-  <br>
-  <strong>Conhecimentos anteriores:</strong> Python • FastAPI • React • JavaScript
-</p>
-
----
+<p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ArthurRodrigues4433&theme=dracula">
