@@ -1,35 +1,39 @@
-<h1 align="center">Arthur Rodrigues</h1>
+<img src="./metrics.terminal.svg" width="100%" alt="Arthur Rodrigues no terminal" />
 
-<h3 align="center">Desenvolvedor Full-Stack</h3>
+<br />
 
-<p align="center">
-  <a href="https://github.com/ArthurRodrigues4433">
-    <img height="180" src="https://github-stats-alpha.vercel.app/api?username=ArthurRodrigues4433&cc=22272e&tc=37BCF6&ic=fff&bc=0000">
-  </a>
-  <a href="https://github.com/ArthurRodrigues4433">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurRodrigues4433&layout=compact&langs_count=7&theme=dracula">
-  </a>
-</p>
+### Arthur Rodrigues
 
-## Perfil
+Desenvolvedor full-stack. Estudante de Análise e Desenvolvimento de Sistemas.
 
-Estudante de **Análise e Desenvolvimento de Sistemas** e estagiário na área de desenvolvimento, trabalhando com **Vue.js** na construção e manutenção de interfaces web.
+Estagiário em desenvolvimento, construindo e mantendo interfaces web com Vue.js.
+Hoje meu foco é o back-end: Java, Spring Boot e APIs REST.
+Também tenho experiência com Python e bancos de dados relacionais.
 
-Estou ampliando meus conhecimentos em desenvolvimento Full Stack, explorando também o desenvolvimento Back-end com **Java, Spring Boot e APIs REST**, além de experiência prévia com Python e bancos de dados relacionais.
+<br />
 
-Busco evoluir através de projetos práticos e da experiência no desenvolvimento de aplicações reais.
 
----
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,python,fastapi,vuejs,react,javascript,html,css" />
-</div>
+<br />
+
+#### // atividade
+
+<img src="./metrics.isocalendar.svg" width="100%" alt="Calendário de contribuições" />
+
+<br />
+
+#### // código
+
 <p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ArthurRodrigues4433&theme=dracula">
+  <img src="./metrics.languages.svg" width="49%" alt="Linguagens" />
+  <img src="./metrics.habits.svg" width="49%" alt="Hábitos de código" />
 </p>
 
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ArthurRodrigues4433&theme=dracula">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ArthurRodrigues4433&theme=dracula">
-</p>
+<br />
+
+#### // conquistas
+
+<img src="./metrics.achievements.svg" width="100%" alt="Conquistas no GitHub" />
+
+<br />
+
+<sub>gerado automaticamente com <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> · atualizado todos os dias</sub>
