@@ -29,7 +29,7 @@
 <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,postgres&theme=dark" />
 
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github&theme=dark" />
 
 </div>
 
