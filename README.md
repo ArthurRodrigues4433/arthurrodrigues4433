@@ -63,8 +63,6 @@ Também me interesso por projetos open source, onde posso explorar diferentes ba
 
 </div>
 
----
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:0D9488,100:0D1117&height=100&section=footer" />
